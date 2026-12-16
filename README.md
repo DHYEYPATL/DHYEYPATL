@@ -34,6 +34,6 @@
 
 <img src="assets/h-activity.svg" width="100%" alt="Contributions">
 
-<img src="https://raw.githubusercontent.com/DHYEYPATL/DHYEYPATL/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
+<img src="https://raw.githubusercontent.com/DHYEYPATL/DHYEYPATL/output/snake.svg" width="100%" alt="Snake moving across my contribution graph">
 
 </div>
